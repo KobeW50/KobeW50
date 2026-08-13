@@ -1,4 +1,4 @@
-Hi, I'm a university student from the USA. I don't really code, so most of my open-source contributions are related to guides and documentation.
+Hi, I'm a university student from the USA. I don't really code, so most of my open-source contributions are related to user resources such as guides and documentation.
 
 Aside from my repositories, check out my [Tasker shares](https://taskernet.com/?user=AS35m8nV4B9FS0PvZgvCBH7rsaoZY8tlqo4rX%2BwYTZMt0FS2FVak2uDkOnatGy5VypExMOs%3D).
 
